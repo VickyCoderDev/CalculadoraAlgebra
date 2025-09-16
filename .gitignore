@@ -1,7 +1,0 @@
-# Python / IDE
-__pycache__/
-*.py[cod]
-venv/
-.vscode/
-*.egg-info/
-*.pyc 
