@@ -1,28 +1,27 @@
 # Calculadora de Álgebra en Python 🧮
 
-Proyecto educativo: calculadora algebraica con **versión consola** y **GUI con Tkinter**.
+Proyecto educativo: calculadora algebraica con **versión consola** 
+🔹 Qué hace
 
----
+Esta calculadora de álgebra está diseñada para ayudarte a trabajar con expresiones matemáticas de manera rápida y sencilla. Con ella podrás:
 
-## 🔹 Qué hace
+Simplificar expresiones algebraicas.
 
-Esta calculadora permite realizar operaciones básicas de álgebra:  
+Factorizar polinomios.
 
-- **Simplificar** expresiones algebraicas  
-- **Factorizar** polinomios  
-- **Resolver** ecuaciones lineales y cuadráticas  
-- **Interfaz gráfica** opcional con Tkinter para mayor facilidad de uso  
+Resolver ecuaciones lineales y cuadráticas.
 
----
+Además, incluye una interfaz gráfica opcional usando Tkinter, para que usarla sea mucho más intuitivo y visual.
 
-## 🔹 Instalación
+🔹 Cómo instalarla
 
-### 1️⃣ Instalar Python
-- Descarga e instala Python 3.10+ desde [python.org](https://www.python.org/downloads/)  
-- Marca la opción **Add Python to PATH** al instalar.
+1️ Instala Python
+Descarga e instala Python 3.10 o superior desde python.org
+.
+Durante la instalación, asegúrate de marcar la opción “Add Python to PATH”, así tu computadora reconocerá los comandos de Python automáticamente.
 
-### 2️⃣ Abrir la terminal en la carpeta del proyecto
-```powershell
+2️ Abre la terminal
+Navega hasta la carpeta donde guardaste el proyecto y estarás listo para comenzar a usar la calculadora.
 cd C:\Users\TU_USUARIO\Desktop\CalculadoraAlgebra
 python -m venv venv
 .\venv\Scripts\Activate.ps1   # Si usas PowerShell
